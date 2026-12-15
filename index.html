@@ -75,7 +75,7 @@
     <div class="wrap stats">
       <div><b data-count="250">0</b><span>hours of SOC training</span></div>
       <div><b data-count="19">0</b><span>Splunk correlation rules</span></div>
-      <div><b data-count="95" data-suffix="%">0</b><span>ML detector accuracy</span></div>
+      <div><b data-count="92" data-suffix="%">0</b><span>ML detector accuracy</span></div>
       <div><b data-count="3.38" data-dec="2">0</b><span>GPA / 4.00</span></div>
     </div>
   </section>
@@ -130,7 +130,7 @@
           <ul>
             <li>Unified <b>Splunk SIEM</b>, <b>Suricata IDS</b>, an <b>OPNsense</b> firewall and an AI anomaly-detection layer into one detection-and-response pipeline for a hospital network.</li>
             <li>Onboarded Syslog, Suricata and firewall logs; built data inputs and indexes; wrote <b>19 correlation rules</b> for brute force, lateral movement and anomalous behaviour.</li>
-            <li>Random Forest anomaly detector: <b>95% accuracy</b>, 95% precision and recall, 0.97 ROC-AUC.</li>
+            <li>ML intrusion detector: trained and compared Random Forest, XGBoost and Logistic Regression; the selected Random Forest reached <b>92% accuracy</b>.</li>
             <li>Segmented 5 hospital services (NTP, Syslog, MQTT, DNS, database) behind OPNsense rules and validated the log pipeline end to end.</li>
           </ul>
           <p class="tags"><span>Splunk</span><span>Suricata</span><span>OPNsense</span><span>Random Forest</span><span>Incident reports</span></p>
@@ -189,7 +189,7 @@
         <article class="card proj reveal">
           <div class="proj-top"><span class="badge">Featured · Graduation project</span><span class="date">Dec 2025 – Jun 2026</span></div>
           <h3>MedaShield SOC</h3>
-          <p>An AI-powered Security Operations Center for hospital networks. Splunk SIEM with 19 correlation rules, Suricata IDS and OPNsense segmentation feed one pipeline; a Random Forest anomaly detector (95% accuracy, 0.97 ROC-AUC) flags unusual traffic; a live dashboard streams events from the Splunk API. Graded Excellent.</p>
+          <p>An AI-powered Security Operations Center for hospital networks. Splunk SIEM with 19 correlation rules, Suricata IDS and OPNsense segmentation feed one pipeline; a Random Forest intrusion detector (92% accuracy, selected over XGBoost and Logistic Regression) flags malicious traffic; a live dashboard streams events from the Splunk API. Graded Excellent.</p>
           <p class="tags"><span>Splunk</span><span>Suricata</span><span>OPNsense</span><span>ML</span><span>Dash · Plotly</span><span>Docker</span></p>
           <a class="more" href="https://github.com/shadykamal328-soc/MedaShield-SOC" target="_blank" rel="noopener">View on GitHub ↗</a>
         </article>

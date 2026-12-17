@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shady Kamal — SOC Analyst (Tier 1) | Blue Team</title>
-<meta name="description" content="Shady Kamal — SOC Analyst (Tier 1) and Blue Team practitioner in Cairo, Egypt. Splunk, QRadar, Suricata, Sysmon, DFIR and threat detection. Builder of MedaShield SOC.">
+<meta name="description" content="Shady Kamal, SOC Analyst (Tier 1) in Cairo. Documented investigations in Splunk and QRadar, a SOC platform graduation project, TryHackMe top 3%. Every claim links to the evidence.">
 <meta property="og:title" content="Shady Kamal — SOC Analyst (Tier 1) | Blue Team">
-<meta property="og:description" content="SIEM triage, log analysis, DFIR case studies and detection engineering. Open to SOC Tier 1 roles.">
+<meta property="og:description" content="Investigations, detections and case reports you can open and read. Open to SOC Tier 1 roles.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://shadykamal328-soc.github.io/">
 <meta property="og:image" content="https://shadykamal328-soc.github.io/assets/og-image.png">
@@ -14,285 +14,284 @@
 <meta property="og:image:height" content="627">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://shadykamal328-soc.github.io/">
-<meta name="theme-color" content="#07111f">
+<meta name="theme-color" content="#0a0f17">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="nav" id="top">
+<header class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="#top" aria-label="Shady Kamal, home">
-      <span class="logo" aria-hidden="true">SK</span><span>Shady Kamal</span>
-    </a>
-    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
-    <nav id="menu" class="menu">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
+    <a class="brand" href="#top"><span class="mark">SK</span>Shady Kamal</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#method">Method</a>
       <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#certs">Certifications</a>
-      <a class="btn btn-sm" href="#contact">Hire me</a>
+      <a href="#skills">Skills</a>
+      <a href="#training">Training</a>
+      <a class="btn sm" href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-  <!-- HERO -->
-  <section class="hero">
-    <div class="grid-bg" aria-hidden="true"></div>
-    <div class="wrap hero-in">
-      <div class="hero-text">
-        <p class="status"><span class="dot"></span> Cairo, Egypt · Open to SOC Tier 1 roles — on-site, hybrid or remote</p>
-        <h1>SOC Analyst<br><span class="grad">Blue Team &amp; DFIR</span></h1>
-        <p class="lead">I turn noisy logs into clear answers. Trained on <b>Splunk</b>, <b>IBM QRadar</b>, <b>Suricata</b> and <b>Sysmon</b> through a 250-hour SOC program at <b>Telecom Egypt (WE)</b>, and built <b>MedaShield SOC</b> — a Splunk-based SOC for hospital networks with 19 correlation rules and an ML anomaly detector.</p>
-        <div class="cta">
-          <a class="btn" href="#projects">View my work</a>
-          <a class="btn btn-ghost" href="assets/Shady_Kamal_CV_SOC_Analyst.pdf" target="_blank" rel="noopener">Download CV ↓</a>
-          <a class="btn btn-ghost" href="#contact">Let's talk</a>
-        </div>
-      </div>
-      <div class="hero-art">
-      <figure class="photo"><img src="assets/shady.jpg" width="640" height="640" alt="Shady Kamal" fetchpriority="high"></figure>
-      <div class="terminal" aria-label="Sample SOC triage output">
-        <div class="t-bar"><i></i><i></i><i></i><span>soc-triage.spl</span></div>
-<pre class="t-body"><code><span class="c">// alert: suspicious PowerShell from IIS worker</span>
-<span class="k">index</span>=sysmon EventCode=1
-  ParentImage="*w3wp.exe"
-  Image="*powershell.exe"
-| <span class="k">stats</span> count <span class="k">by</span> host, CommandLine
-| <span class="k">sort</span> - count
 
-<span class="ok">✔</span> 1 host  · T1059.001 · <span class="warn">escalate → IR</span>
-<span class="cursor">▍</span></code></pre>
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="status"><span class="dot"></span>Open to SOC Analyst (Tier 1) roles · Cairo · on-site, hybrid or remote</p>
+      <h1>I triage alerts, follow the evidence and <em>write down what happened.</em></h1>
+      <p class="lead">I'm Shady Kamal, an IT graduate (2026) training as a SOC analyst. I finished a 250-hour SOC program at Telecom Egypt (WE) and built a SOC platform for my graduation project. Every investigation below is published, so you can check the work, not just the claim.</p>
+      <div class="cta">
+        <a class="btn" href="assets/Shady_Kamal_CV_SOC_Analyst.pdf" target="_blank" rel="noopener">Download CV</a>
+        <a class="btn ghost" href="#work">See the investigations</a>
       </div>
-      </div>
+      <ul class="links-inline">
+        <li><a href="https://www.linkedin.com/in/shady-kamal-19682a25b" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/shadykamal328-soc" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://tryhackme.com/p/shadykamal328" target="_blank" rel="noopener">TryHackMe</a></li>
+        <li><a href="https://cyberdefenders.org/p/shadykamal328/" target="_blank" rel="noopener">CyberDefenders</a></li>
+      </ul>
     </div>
-    <div class="wrap stats">
-      <div><b data-count="250">0</b><span>hours of SOC training</span></div>
-      <div><b data-count="19">0</b><span>Splunk correlation rules</span></div>
-      <div><b data-count="92" data-suffix="%">0</b><span>ML detector accuracy</span></div>
-      <div><b data-count="3.38" data-dec="2">0</b><span>GPA / 4.00</span></div>
-    </div>
-  </section>
+    <figure class="hero-card">
+      <img src="assets/shady.jpg" alt="Shady Kamal" width="160" height="160">
+      <figcaption>
+        <b>Shady Kamal</b>
+        <span>SOC Analyst (Tier 1) · Blue Team &amp; DFIR</span>
+      </figcaption>
+      <pre class="term" aria-hidden="true"><span class="c">$</span> whoami --focus
+alert triage · log analysis
+incident response · DFIR
+<span class="c">$</span> tools
+Splunk · QRadar · Sysmon
+Suricata · Wireshark · Wazuh</pre>
+    </figure>
+  </div>
 
-  <!-- ABOUT -->
-  <section id="about" class="sec">
-    <div class="wrap two">
-      <div>
-        <p class="eyebrow">01 · About</p>
-        <h2>Defender by <span class="grad">practice</span></h2>
-      </div>
-      <div>
-        <p>I'm an Information Technology graduate from Kafr El-Sheikh University (2026) focused on Security Operations. My training at Telecom Egypt (WE) put me on real SIEM workflows: triaging alerts, investigating Windows, Linux and network logs, and following IOCs from first signal to escalation.</p>
-        <p>Outside training I build and document. My graduation project, MedaShield SOC, combines Splunk, Suricata and a machine-learning intrusion detector into one platform for hospital networks, and my Conti ransomware case study walks an intrusion end to end with MITRE ATT&amp;CK mapping.</p>
-        <ul class="ticks">
-          <li>Alert triage and initial incident analysis in Splunk and QRadar</li>
-          <li>Network traffic and IOC investigation with Wireshark and Suricata</li>
-          <li>Endpoint visibility with Sysmon and Windows Security logs</li>
-          <li>Clear incident write-ups mapped to MITRE ATT&amp;CK</li>
-          <li>Python and FastAPI for small security tooling</li>
-        </ul>
-      </div>
-    </div>
-  </section>
+  <div class="wrap">
+    <ul class="proof">
+      <li><b>Top 3%</b><span>TryHackMe worldwide · 135 rooms</span><a href="https://tryhackme.com/p/shadykamal328" target="_blank" rel="noopener">profile ↗</a></li>
+      <li><b>SOC L1</b><span>TryHackMe certificate, 65+ hours</span><a href="https://tryhackme.com/certificate/THM-U6JKUKBEDJ" target="_blank" rel="noopener">verify ↗</a></li>
+      <li><b>250 h</b><span>SOC training at Telecom Egypt (WE)</span><a href="#experience">details</a></li>
+      <li><b>Excellent</b><span>Graduation project: MedaShield SOC</span><a href="https://github.com/shadykamal328-soc/MedaShield-SOC" target="_blank" rel="noopener">code ↗</a></li>
+    </ul>
+  </div>
+</section>
 
-  <!-- SKILLS -->
-  <section id="skills" class="sec alt">
-    <div class="wrap">
-      <p class="eyebrow">02 · Skills</p>
-      <h2>Tools I <span class="grad">work with</span></h2>
-      <div class="cards six">
-        <article class="card reveal"><div class="ic">📊</div><h3>SIEM &amp; Monitoring</h3><p class="tags"><span>Splunk</span><span>Correlation rules</span><span>IBM QRadar</span><span>ELK</span><span>Sysmon</span><span>Alert triage</span></p></article>
-        <article class="card reveal"><div class="ic">🌐</div><h3>Network Security</h3><p class="tags"><span>Suricata IDS</span><span>OPNsense</span><span>Wireshark · tshark</span><span>Zeek</span><span>VLAN · OSPF</span></p></article>
-        <article class="card reveal"><div class="ic">🔎</div><h3>Incident Response &amp; DFIR</h3><p class="tags"><span>Threat hunting</span><span>IOC analysis</span><span>MITRE ATT&amp;CK</span><span>TheHive</span><span>MISP</span><span>FTK Imager</span><span>PCAP forensics</span></p></article>
-        <article class="card reveal"><div class="ic">🖥️</div><h3>Systems</h3><p class="tags"><span>Windows Server</span><span>Active Directory</span><span>Linux (Ubuntu, CentOS)</span><span>Windows &amp; Linux logs</span></p></article>
-        <article class="card reveal"><div class="ic">⚖️</div><h3>GRC &amp; Defense</h3><p class="tags"><span>Defense-in-depth</span><span>Access control</span><span>ISO 27001</span><span>NIST · PCI DSS</span></p></article>
-        <article class="card reveal"><div class="ic">🐍</div><h3>Build &amp; Automate</h3><p class="tags"><span>Python</span><span>C / C++</span><span>Dash · Plotly</span><span>Node-RED</span><span>Docker</span></p></article>
-      </div>
-    </div>
-  </section>
+<!-- WORK -->
+<section class="sec" id="work">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow">Proof of work</p>
+      <h2>Investigations and builds</h2>
+      <p>Each one has a public write-up with queries, evidence and screenshots. Flags and graded answers from training platforms are never published.</p>
+    </header>
 
-  <!-- EXPERIENCE -->
-  <section id="experience" class="sec">
-    <div class="wrap">
-      <p class="eyebrow">03 · Experience</p>
-      <h2>Where I've <span class="grad">trained</span></h2>
-      <ol class="timeline">
-        <li class="reveal">
-          <div class="when">Dec 2025 – Jun 2026</div>
-          <h3>Security Engineer — MedaShield SOC <small>· Kafr El-Sheikh University</small></h3>
-          <p class="where">Graduation project · 9-member team · graded Excellent</p>
-          <ul>
-            <li>Unified <b>Splunk SIEM</b>, <b>Suricata IDS</b>, an <b>OPNsense</b> firewall and an AI anomaly-detection layer into one detection-and-response pipeline for a hospital network.</li>
-            <li>Onboarded Syslog, Suricata and firewall logs; built data inputs and indexes; wrote <b>19 correlation rules</b> for brute force, lateral movement and anomalous behaviour.</li>
-            <li>ML intrusion detector: trained and compared Random Forest, XGBoost and Logistic Regression; the selected Random Forest reached <b>92% accuracy</b>.</li>
-            <li>Segmented 5 hospital services (NTP, Syslog, MQTT, DNS, database) behind OPNsense rules and validated the log pipeline end to end.</li>
-          </ul>
-          <p class="tags"><span>Splunk</span><span>Suricata</span><span>OPNsense</span><span>Random Forest</span><span>Incident reports</span></p>
-        </li>
-        <li class="reveal">
-          <div class="when">Jul 2026 – Aug 2026</div>
-          <h3>Cybersecurity Intern <small>· TCSC – Arab Open University, Egypt</small></h3>
-          <p class="where">Cairo · Cisco Networking Academy program</p>
-          <ul>
-            <li>Completed the Cisco <b>Network Defense</b> course: defense-in-depth, network security devices, access control and monitoring.</li>
-            <li>Strengthened threat detection and network security skills that support SOC operations.</li>
-          </ul>
-          <p class="tags"><span>Network Defense</span><span>Access Control</span><span>Monitoring</span></p>
-        </li>
-        <li class="reveal">
-          <div class="when">Aug 2025 – Dec 2025</div>
-          <h3>SOC Trainee, Blue Team Diploma <small>· Telecom Egypt (WE)</small></h3>
-          <p class="where">Cairo · On-site · 250 hours</p>
-          <ul>
-            <li>Monitored and investigated security events on <b>Splunk</b> and <b>IBM QRadar</b>; performed alert triage and initial incident analysis.</li>
-            <li>Analyzed Windows, Linux and network logs to identify suspicious activity; investigated traffic, IOCs and alerts.</li>
-            <li>Hands-on incident response, threat hunting and log analysis with Wireshark, Suricata IDS and Sysmon.</li>
-            <li>DFIR labs with FTK Imager, ALEAPP and Wireshark; 24 TryHackMe Advent of Cyber 2025 challenges and 3 CyberDefenders investigations on QRadar.</li>
-          </ul>
-          <p class="tags"><span>Splunk</span><span>QRadar</span><span>Suricata</span><span>Sysmon</span><span>Wireshark</span><span>Threat Intel</span></p>
-        </li>
-        <li class="reveal">
-          <div class="when">Jul 2025 – Aug 2025</div>
-          <h3>HCIA Datacom Trainee <small>· Huawei ICT Academy – Egypt</small></h3>
-          <p class="where">Remote · 80 hours</p>
-          <ul>
-            <li>Networking fundamentals: TCP/IP, IPv4/IPv6, routing and switching.</li>
-            <li>Hands-on VLANs, OSPF and enterprise network design — the foundation for reading network telemetry.</li>
-          </ul>
-          <p class="tags"><span>Routing</span><span>Switching</span><span>VLAN</span><span>OSPF</span></p>
-        </li>
-        <li class="reveal">
-          <div class="when">Oct 2022 – Jul 2026</div>
-          <h3>B.Sc. Information Technology <small>· Kafr El-Sheikh University</small></h3>
-          <p class="where">Faculty of Computers and Information · GPA 3.38 / 4.00</p>
-          <ul>
-            <li>Focus on information security, networks, operating systems, Linux administration and cloud computing.</li>
-            <li>Graduation project <b>MedaShield SOC</b> — graded <b>Excellent</b>.</li>
-          </ul>
-        </li>
-      </ol>
-    </div>
-  </section>
+    <article class="case reveal">
+      <div class="case-media">
+        <img src="assets/work/socsim-dns.jpg" alt="Splunk results showing nslookup queries with Base64 subdomains to haz4rdw4re.io; the line containing the flag is blacked out" loading="lazy">
+      </div>
+      <div class="case-body">
+        <p class="tagline"><span class="pill red">Incident · escalated</span><span class="when">Dec 2026 · TryHackMe SOC Simulator</span></p>
+        <h3>Phishing to data theft in five minutes</h3>
+        <p>Worked a live queue of about 32 alerts as a Tier 1 analyst in Splunk, in roughly 75 minutes.</p>
+        <dl class="facts">
+          <div><dt>Found</dt><dd>A ZIP invoice email led to a fileless PowerShell reverse shell (powercat over ngrok), theft from a finance file share, and exfiltration through Base64-encoded DNS lookups.</dd></div>
+          <div><dt>How</dt><dd>Host timeline, then a pivot on parent PID 3728 tied 10+ alerts to one incident. Sender reputation and user interaction closed the spam.</dd></div>
+          <div><dt>Output</dt><dd>Escalation report with timeline, IOCs and MITRE ATT&amp;CK (T1566.001, T1059.001, T1039, T1048.003). The mistakes I made are listed in the write-up.</dd></div>
+        </dl>
+        <p class="tags"><span>Splunk SPL</span><span>Sysmon</span><span>Phishing</span><span>DNS exfiltration</span></p>
+        <a class="more" href="https://github.com/shadykamal328-soc/soc-simulator-phishing-unfolding" target="_blank" rel="noopener">Read the case report ↗</a>
+      </div>
+    </article>
 
-  <!-- PROJECTS -->
-  <section id="projects" class="sec alt">
-    <div class="wrap">
-      <p class="eyebrow">04 · Projects</p>
-      <h2>Selected <span class="grad">work</span></h2>
-      <div class="cards two-col">
-        <article class="card proj reveal">
-          <div class="proj-top"><span class="badge">Featured · Graduation project</span><span class="date">Dec 2025 – Jun 2026</span></div>
-          <h3>MedaShield SOC</h3>
-          <p>An AI-powered Security Operations Center for hospital networks. Splunk SIEM with 19 correlation rules, Suricata IDS and OPNsense segmentation feed one pipeline; a Random Forest intrusion detector (92% accuracy, selected over XGBoost and Logistic Regression) flags malicious traffic; a live dashboard streams events from the Splunk API. Graded Excellent.</p>
-          <p class="tags"><span>Splunk</span><span>Suricata</span><span>OPNsense</span><span>ML</span><span>Dash · Plotly</span><span>Docker</span></p>
-          <a class="more" href="https://github.com/shadykamal328-soc/MedaShield-SOC" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </article>
-        <article class="card proj reveal">
-          <div class="proj-top"><span class="badge red">DFIR case study</span><span class="date">2026</span></div>
-          <h3>Conti Ransomware — Incident Response</h3>
-          <p>An enterprise-style investigation of a Conti ransomware intrusion using Splunk over Sysmon, Windows Security and IIS logs: attack timeline, IOC summary, MITRE ATT&amp;CK mapping, detection ideas and lessons learned.</p>
-          <p class="tags"><span>Splunk</span><span>Sysmon</span><span>IIS logs</span><span>MITRE ATT&amp;CK</span><span>IR report</span></p>
-          <a class="more" href="https://github.com/shadykamal328-soc/conti-ransomware-incident-response" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </article>
-        <article class="card proj reveal">
-          <div class="proj-top"><span class="badge red">Alert triage · SOC Simulator</span><span class="date">Dec 2026</span></div>
-          <h3>Phishing Unfolding — Tier 1 Investigation</h3>
-          <p>Triaged about 32 alerts in Splunk as a Tier 1 analyst. Traced a phishing ZIP to a fileless PowerShell reverse shell (powercat over ngrok), theft from a finance file share and DNS exfiltration with Base64-encoded subdomains; escalated with a timeline, IOCs and MITRE ATT&amp;CK mapping, and closed Windows noise as false positives with evidence. Completed in about 75 minutes against a 1–2 hour estimate; my next target is under 60 minutes with every alert investigated before closing.</p>
-          <p class="tags"><span>Splunk SPL</span><span>Sysmon</span><span>Phishing analysis</span><span>DNS exfiltration</span><span>MITRE ATT&amp;CK</span></p>
-          <a class="more" href="https://github.com/shadykamal328-soc/soc-simulator-phishing-unfolding" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </article>
-        <article class="card proj reveal">
-          <div class="proj-top"><span class="badge">Labs</span><span class="date">Dec 2026</span></div>
-          <h3>Advent of Cyber 2026 — Investigation Reports</h3>
-          <p>Daily TryHackMe challenges written up as SOC investigation reports: what was observed, how it was confirmed and how to detect it. No answers or flags.</p>
-          <p class="tags"><span>TryHackMe</span><span>Log analysis</span><span>Incident reports</span></p>
-          <a class="more" href="https://github.com/shadykamal328-soc/advent-of-cyber-2026" target="_blank" rel="noopener">View on GitHub ↗</a>
-        </article>
-        <article class="card proj reveal">
-          <div class="proj-top"><span class="badge">Lab</span><span class="date">2026</span></div>
-          <h3>IBM QRadar Detection Lab</h3>
-          <p>A QRadar environment with Linux and Windows log sources and custom detection use cases for brute force and authentication anomalies, validated against simulated attack traffic.</p>
-          <p class="tags"><span>IBM QRadar</span><span>Use cases</span><span>Brute force</span><span>Auth anomalies</span></p>
-        </article>
-        <article class="card proj reveal">
-          <div class="proj-top"><span class="badge">Lab</span><span class="date">2026</span></div>
-          <h3>IoT Security Lab (Node-RED + SOAR)</h3>
-          <p>A 5-sensor hospital telemetry lab over MQTT, with automated isolation of a compromised device's traffic.</p>
-          <p class="tags"><span>MQTT</span><span>Node-RED</span><span>SOAR</span><span>IoT</span></p>
-        </article>
-        <article class="card proj reveal">
-          <div class="proj-top"><span class="badge">Labs</span><span class="date">ongoing</span></div>
-          <h3>Blue Team Labs &amp; Write-ups</h3>
-          <p>TryHackMe: <b>top 3%</b> worldwide, 135 rooms, 26 badges, Gold league, SOC Level 1 path completed (65+ hours). Plus CyberDefenders investigations: SIEM, network traffic analysis, incident detection and threat hunting.</p>
-          <p class="tags"><span>TryHackMe</span><span>CyberDefenders</span><span>Threat hunting</span></p>
-          <a class="more" href="https://tryhackme.com/p/shadykamal328" target="_blank" rel="noopener">TryHackMe profile ↗</a> &nbsp; <a class="more" href="https://cyberdefenders.org/p/shadykamal328/" target="_blank" rel="noopener">CyberDefenders profile ↗</a> &nbsp; <a class="more" href="https://github.com/shadykamal328-soc/cyberdefenders" target="_blank" rel="noopener">Write-ups on GitHub ↗</a>
-        </article>
+    <article class="case reveal flip">
+      <div class="case-media">
+        <img src="assets/work/medashield-dashboard.jpg" alt="MedaShield SOC analyst console with live events, critical alerts and severity distribution" loading="lazy">
       </div>
-    </div>
-  </section>
+      <div class="case-body">
+        <p class="tagline"><span class="pill">Build · graduation project</span><span class="when">Dec 2025 – Jun 2026 · graded Excellent</span></p>
+        <h3>MedaShield SOC: a SOC platform for hospital networks</h3>
+        <p>A 9-person team project. I worked on the detection side: SIEM, IDS, network segmentation and the ML model.</p>
+        <dl class="facts">
+          <div><dt>Detect</dt><dd>Splunk with 19 correlation rules (brute force, lateral movement, anomalies) fed by Suricata and OPNsense logs.</dd></div>
+          <div><dt>ML</dt><dd>Random Forest intrusion detector, chosen over XGBoost and Logistic Regression, 92% accuracy.</dd></div>
+          <div><dt>Platform</dt><dd>FastAPI backend and a Next.js analyst console streaming events over WebSockets, deployed with Docker.</dd></div>
+        </dl>
+        <p class="tags"><span>Splunk</span><span>Suricata</span><span>OPNsense</span><span>Python</span><span>Docker</span></p>
+        <a class="more" href="https://github.com/shadykamal328-soc/MedaShield-SOC" target="_blank" rel="noopener">View the repository ↗</a>
+      </div>
+    </article>
 
-  <!-- CERTIFICATIONS -->
-  <section id="certs" class="sec">
-    <div class="wrap">
-      <p class="eyebrow">05 · Certifications</p>
-      <h2>Certificates &amp; <span class="grad">courses</span></h2>
-      <div class="certs">
-        <a class="cert reveal" href="https://tryhackme.com/certificate/THM-U6JKUKBEDJ" target="_blank" rel="noopener"><span class="cb">T</span><div><b>SOC Level 1</b><small>TryHackMe · 2026 · verified ↗</small></div></a>
-        <div class="cert reveal"><span class="cb">C</span><div><b>Network Defense</b><small>Cisco Networking Academy · 2026</small></div></div>
-        <div class="cert reveal"><span class="cb">C</span><div><b>Introduction to Cybersecurity</b><small>Cisco Networking Academy</small></div></div>
-        <div class="cert reveal"><span class="cb">H</span><div><b>GRC Fundamentals</b><small>Hunters 404 · 2026</small></div></div>
-        <div class="cert reveal"><span class="cb">N</span><div><b>SEC504 (GCIH) Prep</b><small>Netriders</small></div></div>
-        <div class="cert reveal"><span class="cb">N</span><div><b>eCIR Prep</b><small>Netriders</small></div></div>
-        <div class="cert reveal"><span class="cb">A</span><div><b>Dynamic Malware Analysis</b><small>Archon Vanguard</small></div></div>
-        <div class="cert reveal"><span class="cb">H</span><div><b>HCIA Datacom</b><small>Huawei ICT Academy · 2025</small></div></div>
-        <div class="cert reveal"><span class="cb">S</span><div><b>CompTIA Security+ (SY0-601) course</b><small>Cybrary</small></div></div>
-        <div class="cert reveal"><span class="cb">E</span><div><b>Applied Python Cryptography</b><small>EC-Council</small></div></div>
-        <div class="cert reveal"><span class="cb">E</span><div><b>Linux Crash for Beginners</b><small>EC-Council</small></div></div>
-      </div>
+    <div class="grid3">
+      <article class="card reveal">
+        <p class="tagline"><span class="pill red">DFIR case study</span></p>
+        <h3>Conti ransomware investigation</h3>
+        <p>End-to-end investigation in Splunk over Sysmon, Windows Security and IIS logs: attack timeline, IOC summary, ATT&amp;CK mapping and detection ideas.</p>
+        <p class="tags"><span>Splunk</span><span>Sysmon</span><span>IIS logs</span></p>
+        <a class="more" href="https://github.com/shadykamal328-soc/conti-ransomware-incident-response" target="_blank" rel="noopener">Case study ↗</a>
+      </article>
+      <article class="card reveal">
+        <p class="tagline"><span class="pill">Daily reports</span></p>
+        <h3>Advent of Cyber 2026</h3>
+        <p>One SOC-style report per day: what happened, how it was confirmed, how to detect it, and the Tier 1 takeaway. No answers or flags.</p>
+        <p class="tags"><span>Windows events</span><span>Phishing</span><span>OSINT</span></p>
+        <a class="more" href="https://github.com/shadykamal328-soc/advent-of-cyber-2026" target="_blank" rel="noopener">Reports ↗</a>
+      </article>
+      <article class="card reveal">
+        <p class="tagline"><span class="pill">Forensics</span></p>
+        <h3>CyberDefenders investigations</h3>
+        <p>Three forensic reports: Android phone evidence with ALEAPP, a Linux insider case with FTK Imager, and multi-protocol network traffic with Wireshark and Brim.</p>
+        <p class="tags"><span>FTK Imager</span><span>ALEAPP</span><span>Wireshark</span></p>
+        <a class="more" href="https://github.com/shadykamal328-soc/cyberdefenders" target="_blank" rel="noopener">Reports ↗</a>
+      </article>
     </div>
-  </section>
 
-  <!-- CONTACT -->
-  <section id="contact" class="sec alt">
-    <div class="wrap two">
-      <div>
-        <p class="eyebrow">06 · Contact</p>
-        <h2>Let's <span class="grad">talk</span></h2>
-        <p>I'm looking for a SOC Analyst (Tier 1) role in Cairo or remote. If your team needs someone who triages carefully and writes things down, I'd like to hear from you.</p>
-        <ul class="info">
-          <li><span>Location</span>Cairo, Egypt</li>
-          <li><span>Work type</span>On-site · Hybrid · Remote</li>
-          <li><span>Availability</span>Open to work</li>
-          <li><span>Languages</span>Arabic (native) · English (professional)</li>
-        </ul>
-      </div>
-      <div class="links">
-        <a class="link" href="mailto:shadykamal328@gmail.com?subject=SOC%20Analyst%20opportunity"><b>Email</b><span>shadykamal328@gmail.com</span></a>
-        <a class="link" href="assets/Shady_Kamal_CV_SOC_Analyst.pdf" target="_blank" rel="noopener"><b>CV</b><span>Download PDF ↓</span></a>
-        <a class="link" href="https://www.linkedin.com/in/shady-kamal-19682a25b" target="_blank" rel="noopener"><b>LinkedIn</b><span>shady-kamal-19682a25b ↗</span></a>
-        <a class="link" href="https://github.com/shadykamal328-soc" target="_blank" rel="noopener"><b>GitHub</b><span>shadykamal328-soc ↗</span></a>
-        <a class="link" href="https://tryhackme.com/certificate/THM-U6JKUKBEDJ" target="_blank" rel="noopener"><b>TryHackMe</b><span>SOC Level 1 certificate ↗</span></a>
-        <a class="link" href="https://tryhackme.com/p/shadykamal328" target="_blank" rel="noopener"><b>TryHackMe profile</b><span>top 3% · 135 rooms ↗</span></a>
-        <a class="link" href="https://cyberdefenders.org/p/shadykamal328/" target="_blank" rel="noopener"><b>CyberDefenders</b><span>Blue Team labs ↗</span></a>
-      </div>
+    <article class="card wide reveal">
+      <p class="tagline"><span class="pill amber">In progress</span><span class="when">Dec 2026</span></p>
+      <h3>SOC home lab: Active Directory monitored by Wazuh</h3>
+      <p>A four-VM lab (domain controller, Windows 11 workstation, Wazuh, Kali). The plan: run real attack techniques against the domain, write a custom Wazuh rule for each, and publish the detections mapped to MITRE ATT&amp;CK. The repository goes public when the first detections work.</p>
+      <p class="tags"><span>Wazuh</span><span>Active Directory</span><span>Sysmon</span><span>Detection engineering</span></p>
+    </article>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="sec alt" id="method">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow">How I work an alert</p>
+      <h2>The same five questions, every time</h2>
+    </header>
+    <ol class="steps">
+      <li class="reveal"><b>What fired, and on what?</b><span>Read the rule, the host, the user and the raw event before forming an opinion.</span></li>
+      <li class="reveal"><b>Is it normal here?</b><span>Expected parent process, path and command line? Has this sender or IP been seen before?</span></li>
+      <li class="reveal"><b>What happened around it?</b><span>Build the host timeline. Pivot on PID, user and IOC to find the rest of the story.</span></li>
+      <li class="reveal"><b>Did it have an impact?</b><span>Payload, user action and activity afterwards decide true or false positive, not how scary it looks.</span></li>
+      <li class="reveal"><b>Write it so the next person can act</b><span>Verdict, evidence, IOCs, ATT&amp;CK mapping and a clear escalation reason or tuning note.</span></li>
+    </ol>
+    <pre class="spl reveal" aria-label="Example Splunk query"><span class="c"># the query I start almost every host investigation with</span>
+index=* "host.name"="win-3450"
+| sort _time
+| table _time event.code process.parent.name process.name process.command_line</pre>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="sec" id="experience">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow">Experience &amp; education</p>
+      <h2>Where I trained</h2>
+    </header>
+    <ol class="timeline">
+      <li class="reveal">
+        <span class="t-when">Jul – Aug 2026</span>
+        <h3>Cybersecurity Intern · TCSC, Arab Open University (Cisco Networking Academy)</h3>
+        <p>Network Defense program: defense in depth, network security devices, access control and monitoring.</p>
+      </li>
+      <li class="reveal">
+        <span class="t-when">Dec 2025 – Jun 2026</span>
+        <h3>Graduation project · MedaShield SOC · Kafr El-Sheikh University</h3>
+        <p>Detection pipeline for a hospital network: Splunk correlation rules, Suricata, OPNsense segmentation of five services, ML intrusion detection. Graded Excellent.</p>
+      </li>
+      <li class="reveal">
+        <span class="t-when">Aug – Dec 2025</span>
+        <h3>SOC Trainee · Blue Team Diploma · Telecom Egypt (WE)</h3>
+        <p>250 hours on site. Alert triage and first-level analysis in Splunk and IBM QRadar; Windows, Linux and network log analysis; IOC investigation; DFIR labs with FTK Imager, ALEAPP and Wireshark.</p>
+      </li>
+      <li class="reveal">
+        <span class="t-when">Jul – Aug 2025</span>
+        <h3>HCIA Datacom Trainee · Huawei ICT Academy</h3>
+        <p>80 hours of networking: TCP/IP, IPv4/IPv6, routing, switching, VLANs and OSPF.</p>
+      </li>
+      <li class="reveal">
+        <span class="t-when">2022 – 2026</span>
+        <h3>B.Sc. Information Technology · Kafr El-Sheikh University</h3>
+        <p>Faculty of Computers and Information. GPA 3.38 / 4.0.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="sec alt" id="skills">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow">Skills</p>
+      <h2>Tools, and where I used them</h2>
+    </header>
+    <div class="skills">
+      <div class="skill reveal"><h3>SIEM &amp; log analysis</h3><p><b>Splunk</b>: SPL, correlation rules, investigations · <a href="https://github.com/shadykamal328-soc/soc-simulator-phishing-unfolding/blob/main/queries.md" target="_blank" rel="noopener">my queries ↗</a></p><p><b>IBM QRadar</b>: triage at WE, detection lab</p><p><b>Sysmon, Windows Event Logs</b>: process trees, 4624/4720</p><p><b>Wazuh</b>: home lab (in progress)</p></div>
+      <div class="skill reveal"><h3>Network</h3><p><b>Suricata IDS</b>, <b>OPNsense</b>: MedaShield</p><p><b>Wireshark</b>, tshark, Brim: PCAP forensics</p><p><b>TCP/IP, DNS</b>, VLANs, OSPF: HCIA</p></div>
+      <div class="skill reveal"><h3>Incident response &amp; DFIR</h3><p><b>MITRE ATT&amp;CK</b> mapping in every report</p><p><b>IOC analysis</b> and threat intel lookups</p><p><b>FTK Imager</b>, <b>ALEAPP</b>: disk and phone evidence</p><p>Phishing analysis, case reports</p></div>
+      <div class="skill reveal"><h3>Systems &amp; code</h3><p><b>Windows Server</b>, Active Directory</p><p><b>Linux</b> (Ubuntu, CentOS)</p><p><b>Python</b>: ML model, automation; C/C++</p><p><b>Docker</b>: MedaShield deployment</p></div>
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- TRAINING -->
+<section class="sec" id="training">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow">Certificates &amp; training</p>
+      <h2>Verified where possible</h2>
+    </header>
+    <div class="certs">
+      <a class="cert reveal" href="https://tryhackme.com/certificate/THM-U6JKUKBEDJ" target="_blank" rel="noopener"><b>SOC Level 1</b><small>TryHackMe · 2026 · verify ↗</small></a>
+      <div class="cert reveal"><b>Network Defense</b><small>Cisco Networking Academy · 2026</small></div>
+      <div class="cert reveal"><b>Blue Team Diploma (250 h)</b><small>Telecom Egypt (WE) · 2025</small></div>
+      <div class="cert reveal"><b>Dynamic Malware Analysis</b><small>Archon Vanguard · 2026</small></div>
+      <div class="cert reveal"><b>GRC Fundamentals</b><small>Hunters 404 · 2026</small></div>
+      <div class="cert reveal"><b>eCIR Incident Response prep</b><small>Netriders Academy · 2025</small></div>
+      <div class="cert reveal"><b>SEC504 prep</b><small>2025</small></div>
+      <div class="cert reveal"><b>HCIA Datacom (80 h)</b><small>Huawei ICT Academy · 2025</small></div>
+      <div class="cert reveal"><b>CompTIA Security+ (SY0-601) course</b><small>2024</small></div>
+      <div class="cert reveal"><b>Introduction to Cybersecurity</b><small>Cisco Networking Academy</small></div>
+    </div>
+    <div class="platforms">
+      <a class="platform reveal" href="https://tryhackme.com/p/shadykamal328" target="_blank" rel="noopener">
+        <img src="https://tryhackme-badges.s3.amazonaws.com/shadykamal328.png" alt="TryHackMe badge for shadykamal328" loading="lazy">
+        <span><b>TryHackMe</b>Top 3% · 135 rooms · 26 badges · Gold league</span>
+      </a>
+      <a class="platform reveal" href="https://cyberdefenders.org/p/shadykamal328/" target="_blank" rel="noopener">
+        <span class="pmark">CD</span>
+        <span><b>CyberDefenders</b>Blue Team forensics labs</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec alt" id="contact">
+  <div class="wrap contact">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Hiring for a SOC team?</h2>
+      <p>I'm looking for a SOC Analyst (Tier 1) role in Cairo or remote. Arabic (native), English (professional). Available now.</p>
+      <a class="btn" href="mailto:shadykamal328@gmail.com?subject=SOC%20Analyst%20opportunity">Email me</a>
+    </div>
+    <ul class="contact-list">
+      <li><span>Email</span><a href="mailto:shadykamal328@gmail.com">shadykamal328@gmail.com</a></li>
+      <li><span>Phone / WhatsApp</span><a href="tel:+201151580182">+20 115 158 0182</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/shady-kamal-19682a25b" target="_blank" rel="noopener">shady-kamal-19682a25b ↗</a></li>
+      <li><span>GitHub</span><a href="https://github.com/shadykamal328-soc" target="_blank" rel="noopener">shadykamal328-soc ↗</a></li>
+      <li><span>CV</span><a href="assets/Shady_Kamal_CV_SOC_Analyst.pdf" target="_blank" rel="noopener">PDF, one page ↓</a></li>
+    </ul>
+  </div>
+</section>
+
 </main>
 
 <footer class="foot">
-  <div class="wrap foot-in">
-    <span class="brand"><span class="logo" aria-hidden="true">SK</span>Shady Kamal</span>
-    <span>© <span id="yr">2026</span> · Detect. Investigate. Document.</span>
-    <a href="#top">Back to top ↑</a>
-  </div>
+  <div class="wrap">© 2026 Shady Kamal · Cairo, Egypt</div>
 </footer>
 
-<script src="main.js" defer></script>
+<script src="main.js"></script>
 </body>
 </html>

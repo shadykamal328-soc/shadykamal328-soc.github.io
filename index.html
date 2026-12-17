@@ -119,12 +119,13 @@ Suricata · Wireshark · Wazuh</pre>
         <h3>MedaShield SOC: a SOC platform for hospital networks</h3>
         <p>A 9-person team project. I worked on the detection side: SIEM, IDS, network segmentation and the ML model.</p>
         <dl class="facts">
-          <div><dt>Detect</dt><dd>Splunk with 19 correlation rules (brute force, lateral movement, anomalies) fed by Suricata and OPNsense logs.</dd></div>
+          <div><dt>Detect</dt><dd>Splunk with 19 hospital correlation rules in SPL (brute force to compromise, sudo abuse, east-west access into care zones, log tampering) fed by syslog, Suricata and OPNsense.</dd></div>
+          <div><dt>Triage</dt><dd>Splunk webhook to the AI service: high-confidence alerts are auto-blocked on OPNsense, the rest go to an analyst for approval on a mobile app.</dd></div>
           <div><dt>ML</dt><dd>Random Forest intrusion detector, chosen over XGBoost and Logistic Regression, 92% accuracy.</dd></div>
           <div><dt>Platform</dt><dd>FastAPI backend and a Next.js analyst console streaming events over WebSockets, deployed with Docker.</dd></div>
         </dl>
         <p class="tags"><span>Splunk</span><span>Suricata</span><span>OPNsense</span><span>Python</span><span>Docker</span></p>
-        <a class="more" href="https://github.com/shadykamal328-soc/MedaShield-SOC" target="_blank" rel="noopener">View the repository ↗</a>
+        <p class="case-links"><a class="more" href="https://sentraq-simulation.shadykamal328.workers.dev/dashboard" target="_blank" rel="noopener">Live demo ↗</a><a class="more" href="https://github.com/shadykamal328-soc/MedaShield-SOC" target="_blank" rel="noopener">Repository ↗</a><a class="more" href="https://github.com/shadykamal328-soc/MedaShield-SOC/blob/main/docs/documentation.pdf" target="_blank" rel="noopener">Project report ↗</a></p>
       </div>
     </article>
 

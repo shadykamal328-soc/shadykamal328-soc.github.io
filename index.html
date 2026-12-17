@@ -121,7 +121,7 @@ Suricata · Wireshark · Wazuh</pre>
         <dl class="facts">
           <div><dt>Detect</dt><dd>Splunk with 19 hospital correlation rules in SPL (brute force to compromise, sudo abuse, east-west access into care zones, log tampering) fed by syslog, Suricata and OPNsense.</dd></div>
           <div><dt>Triage</dt><dd>Splunk webhook to the AI service: high-confidence alerts are auto-blocked on OPNsense, the rest go to an analyst for approval on a mobile app.</dd></div>
-          <div><dt>ML</dt><dd>Random Forest intrusion detector, chosen over XGBoost and Logistic Regression, 92% accuracy.</dd></div>
+          <div><dt>ML</dt><dd>Random Forest intrusion detector, chosen over XGBoost and Logistic Regression: 95% accuracy, 0.97 ROC-AUC.</dd></div>
           <div><dt>Platform</dt><dd>FastAPI backend and a Next.js analyst console streaming events over WebSockets, deployed with Docker.</dd></div>
         </dl>
         <p class="tags"><span>Splunk</span><span>Suricata</span><span>OPNsense</span><span>Python</span><span>Docker</span></p>

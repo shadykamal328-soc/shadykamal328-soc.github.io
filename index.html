@@ -154,6 +154,14 @@ Suricata · Wireshark · Wazuh</pre>
     </div>
 
     <article class="card wide reveal">
+      <p class="tagline"><span class="pill red">Incident · escalated</span><span class="when">Dec 2026 · TryHackMe SOC Simulator</span></p>
+      <h3>SQL injection and a webshell on an online store</h3>
+      <p>Triaged 12 web alerts in Splunk with 12 of 12 classified correctly. Two attackers from one range hit the same server: sqlmap pulled usernames and passwords from the users table, while a second IP found a forgotten upload page, planted a PHP webshell, ran Linux discovery commands and swapped a cron-run script in /tmp for an exfiltration script. Two alerts were customers whose searches contained "selection" and "sleep", closed as false positives.</p>
+      <p class="tags"><span>Splunk SPL</span><span>Web logs</span><span>SQL injection</span><span>Webshell</span><span>MITRE ATT&amp;CK</span></p>
+      <a class="more" href="https://github.com/shadykamal328-soc/soc-simulator-upload-and-conquer" target="_blank" rel="noopener">Read the case report ↗</a>
+    </article>
+
+    <article class="card wide reveal">
       <p class="tagline"><span class="pill amber">In progress</span><span class="when">Dec 2026</span></p>
       <h3>SOC home lab: Active Directory monitored by Wazuh</h3>
       <p>A four-VM lab (domain controller, Windows 11 workstation, Wazuh, Kali). The plan: run real attack techniques against the domain, write a custom Wazuh rule for each, and publish the detections mapped to MITRE ATT&amp;CK. The repository goes public when the first detections work.</p>

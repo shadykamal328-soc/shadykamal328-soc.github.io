@@ -56,6 +56,7 @@
         <li><a href="https://github.com/shadykamal328-soc" target="_blank" rel="noopener">GitHub</a></li>
         <li><a href="https://tryhackme.com/p/shadykamal328" target="_blank" rel="noopener">TryHackMe</a></li>
         <li><a href="https://cyberdefenders.org/p/shadykamal328/" target="_blank" rel="noopener">CyberDefenders</a></li>
+        <li><a href="https://medium.com/@shadykamal328" target="_blank" rel="noopener">Medium</a></li>
       </ul>
     </div>
     <figure class="hero-card">
@@ -75,7 +76,7 @@ Suricata · Wireshark · Python</pre>
 
   <div class="wrap">
     <ul class="proof">
-      <li><b>Top 2%</b><span>TryHackMe worldwide · 156 rooms</span><a href="https://tryhackme.com/p/shadykamal328" target="_blank" rel="noopener">profile ↗</a></li>
+      <li><b>Top 2%</b><span>TryHackMe worldwide · 157 rooms</span><a href="https://tryhackme.com/p/shadykamal328" target="_blank" rel="noopener">profile ↗</a></li>
       <li><b>SOC L1</b><span>TryHackMe certificate, 65+ hours</span><a href="https://tryhackme.com/certificate/THM-U6JKUKBEDJ" target="_blank" rel="noopener">verify ↗</a></li>
       <li><b>250 h</b><span>SOC training at Telecom Egypt (WE)</span><a href="#experience">details</a></li>
       <li><b>Excellent</b><span>Graduation project: MedaShield SOC</span><a href="https://github.com/shadykamal328-soc/MedaShield-SOC" target="_blank" rel="noopener">code ↗</a></li>
@@ -138,9 +139,9 @@ Suricata · Wireshark · Python</pre>
         <a class="more" href="https://github.com/shadykamal328-soc/conti-ransomware-incident-response" target="_blank" rel="noopener">Case study ↗</a>
       </article>
       <article class="card reveal">
-        <p class="tagline"><span class="pill">10 reports</span></p>
+        <p class="tagline"><span class="pill">24 of 24 rooms</span><span class="when">Dec 2026</span></p>
         <h3>Advent of Cyber 2026</h3>
-        <p>Ten SOC-style reports so far: what happened, how it was confirmed, how to detect it, and the Tier 1 takeaway. No answers or flags.</p>
+        <p>Finished all 24 rooms and Side Quest 1. Ten are written up so far as SOC-style reports: what happened, how it was confirmed and how to detect it. No answers or flags.</p>
         <p class="tags"><span>Windows events</span><span>Phishing</span><span>OSINT</span></p>
         <a class="more" href="https://github.com/shadykamal328-soc/advent-of-cyber-2026" target="_blank" rel="noopener">Reports ↗</a>
       </article>
@@ -159,6 +160,14 @@ Suricata · Wireshark · Python</pre>
       <p>Triaged 12 web alerts in Splunk with 12 of 12 classified correctly. Two attackers from one range hit the same server: sqlmap pulled usernames and passwords from the users table, while a second IP found a forgotten upload page, planted a PHP webshell, ran Linux discovery commands and swapped a cron-run script in /tmp for an exfiltration script. Two alerts were customers whose searches contained "selection" and "sleep", closed as false positives.</p>
       <p class="tags"><span>Splunk SPL</span><span>Web logs</span><span>SQL injection</span><span>Webshell</span><span>MITRE ATT&amp;CK</span></p>
       <a class="more" href="https://github.com/shadykamal328-soc/soc-simulator-upload-and-conquer" target="_blank" rel="noopener">Read the case report ↗</a>
+    </article>
+
+    <article class="card wide reveal">
+      <p class="tagline"><span class="pill">Article</span><span class="when">Dec 2026 · TryHackMe lab</span></p>
+      <h3>What Zeek logs tell a SOC analyst</h3>
+      <p>Notes from the TryHackMe Zeek room: which logs to check first, a signature for passwords sent over plain HTTP, and why an FTP brute-force rule should look for the server's 530 reply instead of one username. It also lists the mistakes I made. No answers or flags.</p>
+      <p class="tags"><span>Zeek</span><span>zeek-cut</span><span>PCAP analysis</span><span>FTP brute force</span></p>
+      <a class="more" href="https://medium.com/@shadykamal328/what-zeek-logs-tell-a-soc-analyst-b49d0878711d" target="_blank" rel="noopener">Read on Medium ↗</a>
     </article>
 
     <article class="card wide reveal">
@@ -237,7 +246,7 @@ index=* "host.name"="win-3450"
     </header>
     <div class="skills">
       <div class="skill reveal"><h3>SIEM &amp; log analysis</h3><p><b>Splunk</b>: SPL, correlation rules, investigations · <a href="https://github.com/shadykamal328-soc/soc-simulator-phishing-unfolding/blob/main/queries.md" target="_blank" rel="noopener">my queries ↗</a></p><p><b>IBM QRadar</b>: triage at WE, detection lab</p><p><b>Sysmon, Windows Event Logs</b>: process trees, 4624/4720</p><p><b>Wazuh</b>: home lab (in progress)</p></div>
-      <div class="skill reveal"><h3>Network</h3><p><b>Suricata IDS</b>, <b>OPNsense</b>: MedaShield</p><p><b>Wireshark</b>, tshark, Brim: PCAP forensics</p><p><b>TCP/IP, DNS</b>, VLANs, OSPF: HCIA</p></div>
+      <div class="skill reveal"><h3>Network</h3><p><b>Suricata IDS</b>, <b>OPNsense</b>: MedaShield</p><p><b>Wireshark</b>, tshark, Brim: PCAP forensics</p><p><b>Zeek</b>: logs and signatures, TryHackMe lab</p><p><b>TCP/IP, DNS</b>, VLANs, OSPF: HCIA</p></div>
       <div class="skill reveal"><h3>Incident response &amp; DFIR</h3><p><b>MITRE ATT&amp;CK</b> mapping in every report</p><p><b>IOC analysis</b> and threat intel lookups</p><p><b>FTK Imager</b>, <b>ALEAPP</b>: disk and phone evidence</p><p>Phishing analysis, case reports</p></div>
       <div class="skill reveal"><h3>Systems &amp; code</h3><p><b>Windows Server</b>, Active Directory</p><p><b>Linux</b> (Ubuntu, CentOS)</p><p><b>Python</b>: ML model, automation; C/C++</p><p><b>Docker</b>: MedaShield deployment</p></div>
     </div>
@@ -266,7 +275,7 @@ index=* "host.name"="win-3450"
     <div class="platforms">
       <a class="platform reveal" href="https://tryhackme.com/p/shadykamal328" target="_blank" rel="noopener">
         <img src="https://tryhackme-badges.s3.amazonaws.com/shadykamal328.png" alt="TryHackMe badge for shadykamal328" loading="lazy">
-        <span><b>TryHackMe</b>Top 2% · 156 rooms · 29 badges · Gold league</span>
+        <span><b>TryHackMe</b>Top 2% · 157 rooms · 29 badges · Gold league</span>
       </a>
       <a class="platform reveal" href="https://cyberdefenders.org/p/shadykamal328/" target="_blank" rel="noopener">
         <span class="pmark">CD</span>
@@ -290,6 +299,7 @@ index=* "host.name"="win-3450"
       <li><span>Phone / WhatsApp</span><a href="tel:+201151580182">+20 115 158 0182</a></li>
       <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/shady-kamal-19682a25b" target="_blank" rel="noopener">shady-kamal-19682a25b ↗</a></li>
       <li><span>GitHub</span><a href="https://github.com/shadykamal328-soc" target="_blank" rel="noopener">shadykamal328-soc ↗</a></li>
+      <li><span>Medium</span><a href="https://medium.com/@shadykamal328" target="_blank" rel="noopener">@shadykamal328 ↗</a></li>
       <li><span>CV</span><a href="assets/Shady_Kamal_CV_SOC_Analyst.pdf" target="_blank" rel="noopener">PDF, one page ↓</a></li>
     </ul>
   </div>
